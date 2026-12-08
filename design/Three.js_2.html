@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #000;
+    }
+  </style>
+</head>
+<body>
+<!-- STITCH_THREEJS_START:ANIMATION_12 class="fixed inset-0 w-full h-full bg-transparent" -->
+<div class="fixed inset-0 w-full h-full bg-transparent" style="display:block;">
+<script src="https://ajax.googleapis.com/ajax/libs/threejs/r125/three.min.js"></script>
+<div id="threejs-container-ANIMATION_12" style="width:100%;height:100%"></div>
+<script>
+(function() {
+  const container = document.getElementById('threejs-container-ANIMATION_12');
+  const devicePixelRatio = window.devicePixelRatio || 1;
+  (function() {
+  const width = container.clientWidth || window.innerWidth;
+  const height = container.clientHeight || window.innerHeight;
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(45, width / height, 0.1, 1000);
+  camera.position.z = 5.2;
+
+  const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
+  renderer.setSize(width, height);
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  container.appendChild(renderer.domElement);
+
+  const rootGroup = new THREE.Group();
+  scene.add(rootGroup);
+
+  // Core dark obsidian sphere
+  const globeGeo = new THREE.SphereGeometry(1.65, 36, 36);
+  const globeMat = new THREE.MeshPhongMaterial({
+    color: 0x0d0e12,
+    emissive: 0x111827,
+    specular: 0x1d4ed8,
+    shininess: 35,
+    transparent: true,
+    opacity: 0.92
+  });
+  const globeMesh = new THREE.Mesh(globeGeo, globeMat);
+  rootGroup.add(globeMesh);
+
+  // Wireframe sapphire/violet meridian grid
+  const wireGeo = new THREE.SphereGeometry(1.67, 24, 18);
+  const wireMat = new THREE.MeshBasicMaterial({
+    color: 0x1d4ed8,
+    wireframe: true,
+    transparent: true,
+    opacity: 0.22
+  });
+  const wireMesh = new THREE.Mesh(wireGeo, wireMat);
+  rootGroup.add(wireMesh);
+
+  // Outer orbital halo ring
+  const ringGeo = new THREE.RingGeometry(2.15, 2.18, 64);
+  const ringMat = new THREE.MeshBasicMaterial({
+    color: 0xd4af37,
+    side: THREE.DoubleSide,
+    transparent: true,
+    opacity: 0.35
+  });
+  const ringMesh = new THREE.Mesh(ringGeo, ringMat);
+  ringMesh.rotation.x = Math.PI / 2.4;
+  ringMesh.rotation.y = Math.PI / 8;
+  rootGroup.add(ringMesh);
+
+  // Helper to convert lat/lon to 3D sphere coordinates
+  function latLonToVec3(lat, lon, radius) {
+    const phi = (90 - lat) * (Math.PI / 180);
+    const theta = (lon + 180) * (Math.PI / 180);
+    const x = -radius * Math.sin(phi) * Math.cos(theta);
+    const z = radius * Math.sin(phi) * Math.sin(theta);
+    const y = radius * Math.cos(phi);
+    return new THREE.Vector3(x, y, z);
+  }
+
+  // City nodes (Horn of Africa cluster centered)
+  const cities = [
+    // Worked In (Gold)
+    { name: 'Hargeisa', lat: 9.56, lon: 44.06, hub: true },
+    { name: 'Mogadishu', lat: 2.04, lon: 45.31, hub: true },
+    { name: 'Jigjiga', lat: 9.35, lon: 42.80, hub: true },
+    // Now Serving (Cyan/Violet)
+    { name: 'Berbera', lat: 10.43, lon: 45.01, hub: false },
+    { name: 'Burco', lat: 9.52, lon: 45.53, hub: false },
+    { name: 'Borama', lat: 9.93, lon: 43.18, hub: false },
+    { name: 'Garowe', lat: 8.40, lon: 48.48, hub: false },
+    { name: 'Bosaso', lat: 11.28, lon: 49.18, hub: false },
+    { name: 'Kismayo', lat: -0.35, lon: 42.54, hub: false },
+    { name: 'Dire Dawa', lat: 9.60, lon: 41.86, hub: false },
+    { name: 'Addis Ababa', lat: 9.03, lon: 38.74, hub: false }
+  ];
+
+  const nodeGroup = new THREE.Group();
+  // Rotate nodeGroup so Horn of Africa faces camera
+  nodeGroup.rotation.y = -2.35;
+  nodeGroup.rotation.x = 0.12;
+  rootGroup.add(nodeGroup);
+
+  const hubGeo = new THREE.SphereGeometry(0.055, 16, 16);
+  const hubMat = new THREE.MeshBasicMaterial({ color: 0xd4af37 });
+  const cityGeo = new THREE.SphereGeometry(0.038, 12, 12);
+  const cityMat = new THREE.MeshBasicMaterial({ color: 0x06b6d4 });
+
+  const nodePositions = [];
+  cities.forEach((c) => {
+    const pos = latLonToVec3(c.lat, c.lon, 1.7);
+    nodePositions.push({ pos, hub: c.hub });
+    const mesh = new THREE.Mesh(c.hub ? hubGeo : cityGeo, c.hub ? hubMat : cityMat);
+    mesh.position.copy(pos);
+    nodeGroup.add(mesh);
+
+    if (c.hub) {
+      const pulseGeo = new THREE.RingGeometry(0.075, 0.095, 24);
+      const pulseMat = new THREE.MeshBasicMaterial({
+        color: 0xd4af37,
+        side: THREE.DoubleSide,
+        transparent: true,
+        opacity: 0.7
+      });
+      const pulse = new THREE.Mesh(pulseGeo, pulseMat);
+      pulse.position.copy(pos);
+      pulse.lookAt(new THREE.Vector3(0, 0, 0));
+      nodeGroup.add(pulse);
+    }
+  });
+
+  // Connect hubs to regional cities with subtle glowing arcs
+  const lineMat = new THREE.LineBasicMaterial({
+    color: 0x7c3aed,
+    transparent: true,
+    opacity: 0.45
+  });
+  const hargeisaPos = nodePositions[0].pos;
+  for (let i = 1; i < nodePositions.length; i++) {
+    const targetPos = nodePositions[i].pos;
+    const mid = hargeisaPos.clone().add(targetPos).multiplyScalar(0.5).normalize().multiplyScalar(1.95);
+    const curve = new THREE.QuadraticBezierCurve3(hargeisaPos, mid, targetPos);
+    const points = curve.getPoints(24);
+    const arcGeo = new THREE.BufferGeometry().setFromPoints(points);
+    const arcLine = new THREE.Line(arcGeo, lineMat);
+    nodeGroup.add(arcLine);
+  }
+
+  // Ambient particles
+  const pCount = 140;
+  const pGeo = new THREE.BufferGeometry();
+  const pPos = new Float32Array(pCount * 3);
+  for (let i = 0; i < pCount * 3; i++) {
+    pPos[i] = (Math.random() - 0.5) * 9;
+  }
+  pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
+  const pMat = new THREE.PointsMaterial({
+    color: 0x06b6d4,
+    size: 0.035,
+    transparent: true,
+    opacity: 0.65
+  });
+  const particles = new THREE.Points(pGeo, pMat);
+  scene.add(particles);
+
+  // Lighting
+  const ambient = new THREE.AmbientLight(0xffffff, 0.6);
+  scene.add(ambient);
+  const keyLight = new THREE.PointLight(0x06b6d4, 2.2, 20);
+  keyLight.position.set(4, 3, 5);
+  scene.add(keyLight);
+  const rimLight = new THREE.PointLight(0xd4af37, 1.8, 20);
+  rimLight.position.set(-4, -3, 3);
+  scene.add(rimLight);
+
+  let targetX = 0;
+  let targetY = 0;
+  const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  window.addEventListener('mousemove', (e) => {
+    targetX = (e.clientX / window.innerWidth - 0.5) * 0.7;
+    targetY = (e.clientY / window.innerHeight - 0.5) * 0.5;
+  });
+  window.addEventListener('touchmove', (e) => {
+    if (e.touches.length > 0) {
+      targetX = (e.touches[0].clientX / window.innerWidth - 0.5) * 0.7;
+      targetY = (e.touches[0].clientY / window.innerHeight - 0.5) * 0.5;
+    }
+  }, { passive: true });
+
+  window.addEventListener('resize', () => {
+    const w = container.clientWidth || window.innerWidth;
+    const h = container.clientHeight || window.innerHeight;
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+    renderer.setSize(w, h);
+  });
+
+  function animate() {
+    requestAnimationFrame(animate);
+    if (!prefersReducedMotion) {
+      rootGroup.rotation.y += 0.0025;
+      ringMesh.rotation.z += 0.0015;
+      particles.rotation.y -= 0.0008;
+    }
+    rootGroup.rotation.y += (targetX - rootGroup.rotation.y * 0.25) * 0.03;
+    rootGroup.rotation.x += (targetY - rootGroup.rotation.x) * 0.05;
+    renderer.render(scene, camera);
+  }
+  animate();
+})();
+})();
+</script>
+</div>
+<!-- STITCH_THREEJS_END:ANIMATION_12 -->
+</body>
+</html>

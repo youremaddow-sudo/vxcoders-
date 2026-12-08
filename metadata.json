@@ -1,0 +1,6 @@
+{
+  "name": "Vxcoders — Engineering Digital Change in the Horn of Africa",
+  "description": "Apps born in the Horn of Africa, built to solve real problems. Bespoke fintech, logistics, healthtech, civic, and edtech digital craftsmanship.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
