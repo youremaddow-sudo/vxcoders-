@@ -12,7 +12,7 @@ export function ResilientImage({
   src,
   alt,
   className = '',
-  fallbackTitle = 'Vxcoders Studio',
+  fallbackTitle = 'VX Digital Design Studio',
   fallbackIcon = 'layers',
 }: ResilientImageProps) {
   const [failed, setFailed] = useState(false);

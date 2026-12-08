@@ -56,7 +56,7 @@ export function AboutView({ language }: AboutViewProps) {
               <ResilientImage
                 src={ABOUT_STORY_IMAGE}
                 alt="An architectural, ultra-luxury modern design and software engineering studio in East Africa at dusk."
-                fallbackTitle="Vxcoders Studio · Horn of Africa"
+                fallbackTitle="VX Digital Design Studio · Horn of Africa"
                 fallbackIcon="apartment"
                 className="w-full h-[380px] md:h-[460px] object-cover rounded-lg"
               />
@@ -80,7 +80,7 @@ export function AboutView({ language }: AboutViewProps) {
           <div className="space-y-3">
             <span className="font-label-sm text-primary uppercase">Architectural Precision</span>
             <h2 className="font-headline-lg-mobile md:font-headline-lg text-on-surface">
-              Four Pillars of Vxcoders
+              Four Pillars of VX Digital Design
             </h2>
           </div>
           <p className="font-body-md text-on-surface-variant max-w-md">

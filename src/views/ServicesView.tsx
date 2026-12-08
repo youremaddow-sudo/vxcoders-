@@ -84,7 +84,7 @@ export function ServicesView({ language, onNavigate }: ServicesViewProps) {
               intensity={6}
               onClick={() =>
                 onNavigate('request', {
-                  prefillIdea: `We would like to engage Vxcoders for ${cap.title} (${cap.tags.join(', ')}).`,
+                  prefillIdea: `We would like to engage VX Digital Design for ${cap.title} (${cap.tags.join(', ')}).`,
                 })
               }
               className={`${cap.spanClass} relative rounded-xl bg-surface-container-low/75 backdrop-blur-xl border border-outline-variant/30 hover:border-tertiary/60 p-8 flex flex-col justify-between gap-8 overflow-hidden group cursor-pointer`}

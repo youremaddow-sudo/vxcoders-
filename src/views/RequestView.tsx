@@ -238,7 +238,7 @@ export function RequestView({ language, prefillIdea }: RequestViewProps) {
                   <h2 className="font-headline-sm text-on-surface">Request Dispatched</h2>
                   <p className="font-body-md text-on-surface-variant">
                     Thank you, <span className="text-on-surface font-semibold">{submittedName}</span>. Your brief has been routed to{' '}
-                    <span className="text-tertiary">hello@vxcoders.com</span>.
+                    <span className="text-tertiary">hello@vxdigitaldesign.com</span>.
                   </p>
                 </div>
                 <div className="pt-4">
@@ -298,13 +298,13 @@ export function RequestView({ language, prefillIdea }: RequestViewProps) {
               </p>
             </div>
             <a
-              href="mailto:hello@vxcoders.com"
+              href="mailto:hello@vxdigitaldesign.com"
               className="group flex items-center justify-between p-4 rounded-lg bg-surface-container-lowest/80 border border-outline-variant/40 hover:border-tertiary/60 transition-colors duration-200"
             >
               <div>
                 <span className="block font-label-sm text-on-surface-variant">Studio Email</span>
                 <span className="font-title-lg text-on-surface group-hover:text-tertiary transition-colors duration-200">
-                  hello@vxcoders.com
+                  hello@vxdigitaldesign.com
                 </span>
               </div>
               <span

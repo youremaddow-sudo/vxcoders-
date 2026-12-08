@@ -200,7 +200,7 @@ export function ImpactView({ language, onNavigate }: ImpactViewProps) {
         {/* Editorial CTA Banner */}
         <section className="p-8 md:p-12 rounded-xl bg-surface-container-low/85 backdrop-blur-xl border border-tertiary/30 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div className="space-y-2 max-w-2xl">
-            <span className="font-label-sm text-tertiary uppercase">Partner With Vxcoders</span>
+            <span className="font-label-sm text-tertiary uppercase">Partner With VX Digital Design</span>
             <h2 className="font-headline-md text-on-surface">{t.ctaTitle}</h2>
             <p className="font-body-md text-on-surface-variant">{t.ctaDesc}</p>
           </div>

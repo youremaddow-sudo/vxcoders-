@@ -20,7 +20,7 @@ export function Footer({ currentPage, onNavigate, language }: FooterProps) {
             onClick={() => onNavigate('home')}
             className="font-title-lg font-bold text-on-surface hover:text-tertiary transition-colors cursor-pointer"
           >
-            Vxcoders
+            VX Digital Design
           </button>
           <p className="font-body-sm text-on-surface-variant">{t.footer.copyright}</p>
         </div>
@@ -42,10 +42,10 @@ export function Footer({ currentPage, onNavigate, language }: FooterProps) {
             );
           })}
           <a
-            href="mailto:hello@vxcoders.com"
+            href="mailto:hello@vxdigitaldesign.com"
             className="font-label-sm text-on-surface-variant hover:text-primary transition-colors duration-200 whitespace-nowrap"
           >
-            hello@vxcoders.com
+            hello@vxdigitaldesign.com
           </a>
         </nav>
       </div>

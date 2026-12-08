@@ -153,7 +153,7 @@ export const TRANSLATIONS: Record<
       headlineLead: 'Engineered for',
       headlineAccent: 'Scale & Sovereignty',
       subtitle:
-        'Explore 11 production-grade applications crafted by Vxcoders across Mogadishu, Addis Ababa, Nairobi, and Hargeisa—powering finance, logistics, healthcare, civic infrastructure, and education.',
+        'Explore 11 production-grade applications crafted by VX Digital Design across Mogadishu, Addis Ababa, Nairobi, and Hargeisa—powering finance, logistics, healthcare, civic infrastructure, and education.',
       platformsLabel: 'Live Platforms',
       usersLabel: 'Active Users',
       viewDetails: 'View Details',
@@ -175,7 +175,7 @@ export const TRANSLATIONS: Record<
       headlineAccent: 'Rooted',
       headlineEnd: 'Across Borders.',
       subtitle:
-        'From our foundational studios to emerging commercial corridors, Vxcoders engineers sovereign-grade mobile and web platforms across 11 key cities.',
+        'From our foundational studios to emerging commercial corridors, VX Digital Design engineers sovereign-grade mobile and web platforms across 11 key cities.',
       workedIn: 'Worked In',
       nowServing: 'Now Serving',
     },
@@ -193,7 +193,7 @@ export const TRANSLATIONS: Record<
       eyebrow: 'OUR STORY',
       headline: 'Apps born in the Horn of Africa, built to solve real problems.',
       subtitle:
-        'Vxcoders is an avant-garde digital product studio rooted in Addis Ababa, Mogadishu, and Nairobi. We partner with visionary founders and global enterprises to architect resilient, luxury-grade software engineered for real-world impact.',
+        'VX Digital Design is an avant-garde digital product studio rooted in Addis Ababa, Mogadishu, and Nairobi. We partner with visionary founders and global enterprises to architect resilient, luxury-grade software engineered for real-world impact.',
       explorePhilosophy: 'Explore Our Philosophy',
       meetStudio: 'Meet the Studio',
     },
@@ -207,7 +207,7 @@ export const TRANSLATIONS: Record<
       ndaNote: 'Protected by strict NDA upon submission.',
     },
     footer: {
-      copyright: '© 2025 Vxcoders. Crafted in the Horn of Africa.',
+      copyright: '© 2025 VX Digital Design. Crafted in the Horn of Africa.',
     },
   },
   SO: {
@@ -241,7 +241,7 @@ export const TRANSLATIONS: Record<
       headlineLead: 'Loogu Naqshadeeyay',
       headlineAccent: 'Baaxad & Madax-bannaani',
       subtitle:
-        'Sahami 11 barnaamij oo heer caalami ah oo ay Vxcoders ka dhistay Muqdisho, Addis Ababa, Nairobi, iyo Hargeysa.',
+        'Sahami 11 barnaamij oo heer caalami ah oo ay VX Digital Design ka dhistay Muqdisho, Addis Ababa, Nairobi, iyo Hargeysa.',
       platformsLabel: 'Barnaamijyo Shaqeeya',
       usersLabel: 'Isticmaalayaasha',
       viewDetails: 'Eeg Faahfaahinta',
@@ -263,7 +263,7 @@ export const TRANSLATIONS: Record<
       headlineAccent: 'Xididdo Leh',
       headlineEnd: 'Xuduudaha Gudahooda.',
       subtitle:
-        'Laga bilaabo istuudiyayaasheenna aasaasiga ah ilaa marinnada ganacsiga, Vxcoders waxay ka shaqeysaa 11 magaalo.',
+        'Laga bilaabo istuudiyayaasheenna aasaasiga ah ilaa marinnada ganacsiga, VX Digital Design waxay ka shaqeysaa 11 magaalo.',
       workedIn: 'Ka Shaqaynay',
       nowServing: 'Hadda U Adeegnaa',
     },
@@ -281,7 +281,7 @@ export const TRANSLATIONS: Record<
       eyebrow: 'SHEEKADEENNA',
       headline: 'Barnaamijyo ku dhashay Geeska Afrika, loo dhisay xallinta dhibaatooyinka dhabta ah.',
       subtitle:
-        'Vxcoders waa istuudiyo farsamo dijitaal ah oo ku saleysan Addis Ababa, Muqdisho, iyo Nairobi, kaas oo dhisa barnaamijyo adkeysi leh.',
+        'VX Digital Design waa istuudiyo farsamo dijitaal ah oo ku saleysan Addis Ababa, Muqdisho, iyo Nairobi, kaas oo dhisa barnaamijyo adkeysi leh.',
       explorePhilosophy: 'Sahami Falsafaddeenna',
       meetStudio: 'La Kulmi Istuudiyaha',
     },
@@ -295,7 +295,7 @@ export const TRANSLATIONS: Record<
       ndaNote: 'Waxaa lagu ilaaliyaa heshiis qarsoodi ah (NDA).',
     },
     footer: {
-      copyright: '© 2025 Vxcoders. Lagu farsameeyay Geeska Afrika.',
+      copyright: '© 2025 VX Digital Design. Lagu farsameeyay Geeska Afrika.',
     },
   },
   AM: {
@@ -329,7 +329,7 @@ export const TRANSLATIONS: Record<
       headlineLead: 'ለስፋት እና',
       headlineAccent: 'ሉዓላዊነት የተገነባ',
       subtitle:
-        'በሞቃዲሾ፣ አዲስ አበባ፣ ናይሮቢ እና ሃርጌሳ በVxcoders የተገነቡ 11 የላቁ መተግበሪያዎችን ይመልከቱ።',
+        'በሞቃዲሾ፣ አዲስ አበባ፣ ናይሮቢ እና ሃርጌሳ በVX Digital Design የተገነቡ 11 የላቁ መተግበሪያዎችን ይመልከቱ።',
       platformsLabel: 'ንቁ መተግበሪያዎች',
       usersLabel: 'ንቁ ተጠቃሚዎች',
       viewDetails: 'ዝርዝር ይመልከቱ',
@@ -351,7 +351,7 @@ export const TRANSLATIONS: Record<
       headlineAccent: 'ስር የሰደደ',
       headlineEnd: 'በድንበሮች ውስጥ።',
       subtitle:
-        'ከመሠረታዊ ስቱዲዮዎቻችን እስከ አዳዲስ የንግድ ኮሪደሮች ድረስ Vxcoders በ11 ቁልፍ ከተሞች ውስጥ ይሰራል።',
+        'ከመሠረታዊ ስቱዲዮዎቻችን እስከ አዳዲስ የንግድ ኮሪደሮች ድረስ VX Digital Design በ11 ቁልፍ ከተሞች ውስጥ ይሰራል።',
       workedIn: 'የሰራንባቸው',
       nowServing: 'አሁን የምናገለግላቸው',
     },
@@ -369,7 +369,7 @@ export const TRANSLATIONS: Record<
       eyebrow: 'ታሪካችን',
       headline: 'በአፍሪካ ቀንድ የተወለዱ፣ እውነተኛ ችግሮችን ለመፍታት የተገነቡ መተግበሪያዎች።',
       subtitle:
-        'Vxcoders በአዲስ አበባ፣ ሞቃዲሾ እና ናይሮቢ የተመሰረተ ዘመናዊ የዲጂታል ምርት ስቱዲዮ ነው።',
+        'VX Digital Design በአዲስ አበባ፣ ሞቃዲሾ እና ናይሮቢ የተመሰረተ ዘመናዊ የዲጂታል ምርት ስቱዲዮ ነው።',
       explorePhilosophy: 'ፍልስፍናችንን ይመልከቱ',
       meetStudio: 'ስቱዲዮውን ይተዋወቁ',
     },
@@ -383,7 +383,7 @@ export const TRANSLATIONS: Record<
       ndaNote: 'ሲላክ በጥብቅ NDA የተጠበቀ ነው።',
     },
     footer: {
-      copyright: '© 2025 Vxcoders. በአፍሪካ ቀንድ የተሰራ።',
+      copyright: '© 2025 VX Digital Design. በአፍሪካ ቀንድ የተሰራ።',
     },
   },
   AR: {
@@ -417,7 +417,7 @@ export const TRANSLATIONS: Record<
       headlineLead: 'مهندسة من أجل',
       headlineAccent: 'التوسع والسيادة',
       subtitle:
-        'استكشف 11 تطبيقاً إنتاجياً طورتها Vxcoders في مقديشو وأديس أبابا ونيروبي وهرجيسا في قطاعات التمويل واللوجستيات والصحة والتعليم.',
+        'استكشف 11 تطبيقاً إنتاجياً طورتها VX Digital Design في مقديشو وأديس أبابا ونيروبي وهرجيسا في قطاعات التمويل واللوجستيات والصحة والتعليم.',
       platformsLabel: 'منصات حية',
       usersLabel: 'مستخدم نشط',
       viewDetails: 'عرض التفاصيل',
@@ -439,7 +439,7 @@ export const TRANSLATIONS: Record<
       headlineAccent: 'متجذرة',
       headlineEnd: 'عبر الحدود.',
       subtitle:
-        'من استوديوهاتنا التأسيسية إلى الممرات التجارية الصاعدة، تطور Vxcoders منصات سيادية عبر 11 مدينة رئيسية.',
+        'من استوديوهاتنا التأسيسية إلى الممرات التجارية الصاعدة، تطور VX Digital Design منصات سيادية عبر 11 مدينة رئيسية.',
       workedIn: 'عملنا فيها',
       nowServing: 'نخدمها الآن',
     },
@@ -457,7 +457,7 @@ export const TRANSLATIONS: Record<
       eyebrow: 'قصتنا',
       headline: 'تطبيقات وُلدت في القرن الأفريقي، وبُنيت لحل مشكلات واقعية.',
       subtitle:
-        'Vxcoders استوديو منتجات رقمية طليعي متجذر في أديس أبابا ومقديشو ونيروبي، نصمم برمجيات فائقة الموثوقية لأثر حقيقي.',
+        'VX Digital Design استوديو منتجات رقمية طليعي متجذر في أديس أبابا ومقديشو ونيروبي، نصمم برمجيات فائقة الموثوقية لأثر حقيقي.',
       explorePhilosophy: 'استكشف فلسفتنا',
       meetStudio: 'تعرّف على الاستوديو',
     },
@@ -471,7 +471,7 @@ export const TRANSLATIONS: Record<
       ndaNote: 'محمي باتفاقية عدم إفشاء صارمة فور الإرسال.',
     },
     footer: {
-      copyright: '© 2025 Vxcoders. صُنع بحرفية في القرن الأفريقي.',
+      copyright: '© 2025 VX Digital Design. صُنع بحرفية في القرن الأفريقي.',
     },
   },
 };
@@ -922,7 +922,7 @@ export const ABOUT_PILLARS = [
     icon: 'auto_awesome',
     title: 'Leadership Philosophy',
     description:
-      'We lead through mentorship, radical ownership, and quiet authority. Every engineer and designer at Vxcoders is empowered to think like a founder and craft like an artisan.',
+      'We lead through mentorship, radical ownership, and quiet authority. Every engineer and designer at VX Digital Design is empowered to think like a founder and craft like an artisan.',
     accent: 'primary' as const,
   },
 ];
